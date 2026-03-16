@@ -1,0 +1,1 @@
+A hospital management website designed to register patients, record diagnoses, and manage prescribed drugs. Built with HTML and CSS, it demonstrates practical skills in web design, form handling, and structured data presentation for healthcare workflows.
