@@ -1,0 +1,61 @@
+body{
+font-family: Arial, sans-serif;
+background-color: lightgray;
+margin:0;
+padding:0;
+}
+
+/* Form Title */
+h2{
+text-align:center;
+margin-top:40px;
+}
+
+/* Form container */
+form{
+background-color:white;
+width:350px;
+margin:30px auto;
+padding:20px;
+border-radius:10px;
+box-shadow:0px 0px 10px gray;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="number"],
+input[type="password"]{
+width:100%;
+padding:8px;
+margin-top:5px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+/* Radio buttons */
+input[type="radio"]{
+margin-right:5px;
+}
+
+/* Buttons */
+input[type="submit"],
+input[type="reset"]{
+padding:10px 15px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+margin-top:10px;
+}
+
+/* Submit button */
+input[type="submit"]{
+background-color:green;
+color:white;
+}
+
+/* Reset button */
+input[type="reset"]{
+background-color:red;
+color:white;
+}

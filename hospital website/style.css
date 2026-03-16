@@ -1,0 +1,31 @@
+body{
+font-family: Arial;
+margin:0;
+}
+
+header{
+background-color: lightblue;
+padding:20px;
+text-align:center;
+}
+
+nav ul{
+list-style:none;
+}
+
+nav ul li{
+display:inline-block;
+margin:15px;
+position:relative;
+}
+
+section{
+background-color: lightyellow;
+padding:20px;
+}
+
+footer{
+background-color: lightgreen;
+padding:20px;
+text-align:center;
+}
